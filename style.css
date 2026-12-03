@@ -1,0 +1,20 @@
+:root{color-scheme:light dark;--bg:light-dark(#f3efe4,#141a16);--ink:light-dark(#1d2a22,#eef0e6);--muted:light-dark(#5f6a5a,#a3ad9c);--panel:light-dark(#fffdf6,#1f2822);--line:light-dark(#ddd6c4,#34402f);--board:#1f4d3a;--gold:#d9a521}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Hiragino Sans","Noto Sans JP",system-ui,sans-serif}
+a{color:light-dark(#1f6a4e,#8fd3b3)}
+.hero{background:var(--board);color:#f3ead2;padding:48px 20px 40px}
+.hero .in,.main{max-width:760px;margin:0 auto}
+.hero img{width:112px;height:112px;border-radius:26px;display:block;margin-bottom:18px}
+.hero h1{font-size:40px;line-height:1.1;margin:0 0 10px}
+.hero p{margin:0;font-size:18px;opacity:.9}
+.main{padding:32px 20px 56px}
+h2{font-size:22px;margin:36px 0 10px}
+h2:first-child{margin-top:0}
+.cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.card b{display:block;margin-bottom:4px}
+.mail{display:inline-block;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-weight:700;word-break:break-all}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:20px;text-align:center}
+.policy h2{font-size:19px;margin-top:28px}
+.policy ul{padding-left:1.3em}
+.date{color:var(--muted);font-size:14px}
